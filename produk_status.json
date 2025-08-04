@@ -1,0 +1,7 @@
+{
+    "nonaktif": [
+        "<br \/>\r\n<b>Warning<\/b>:  Undefined variable $fetch_produk in <b>C:\\xampp\\htdocs\\P_Unggang_App\\admin\\admin_product.php<\/b> on line <b>174<\/b><br \/>\r\n<br \/>\r\n<b>Warning<\/b>:  Trying to access array offset on value of type null in <b>C:\\xampp\\htdocs\\P_Unggang_App\\admin\\admin_product.php<\/b> on line <b>174<\/b><br \/>\r\n",
+        "15",
+        "16"
+    ]
+}
